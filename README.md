@@ -1,12 +1,12 @@
 # ⚜️ SAGESSE :: Sabedoria Francesa — Desafio de Francês
 
-Um jogo educativo interativo desenvolvido em HTML, CSS e JavaScript puro para aprender francês através de citações históricas de grandes filósofos, escritores e pensadores francófonos[cite: 11].
+Um jogo educativo interativo desenvolvido em HTML, CSS e JavaScript puro para aprender francês através de citações históricas de grandes filósofos, escritores e pensadores francófonos.
 
 ---
 
 ## 📋 Sobre o Projeto
 
-**SAGESSE** desafia o jogador a reconstruir, na ordem exata, 50 citações célebres da filosofia e literatura francesa a partir de suas traduções em português e de um banco de palavras embaralhadas[cite: 11].
+**SAGESSE** desafia o jogador a reconstruir, na ordem exata, 50 citações célebres da filosofia e literatura francesa a partir de suas traduções em português e de um banco de palavras embaralhadas.
 
 ### Principais Funcionalidades
 * **50 Citações Clássicas:** Frases originais de autores como René Descartes, Voltaire, Jean-Jacques Rousseau, Blaise Pascal, Albert Camus, Jean-Paul Sartre, Simone de Beauvoir, Michel de Montaigne, Montesquieu, Denis Diderot, Michel Foucault, Antoine de Saint-Exupéry, Victor Hugo, entre outros.
@@ -17,7 +17,7 @@ Um jogo educativo interativo desenvolvido em HTML, CSS e JavaScript puro para ap
   * **500 pontos (100%):** *Maître de la Sorbonne ⚜️*
   * **350 a 490 pontos (70% ou mais):** *Penseur des Lumières 📜*
   * **200 a 340 pontos (40% ou mais):** *Philosophe de Café ☕*
-  * **Abaixo de 200 pontos:** *Étudiant de la Philosophie*[cite: 11]
+  * **Abaixo de 200 pontos:** *Étudiant de la Philosophie*.
 
 ---
 
@@ -26,7 +26,7 @@ Um jogo educativo interativo desenvolvido em HTML, CSS e JavaScript puro para ap
 * **HTML5:** Estrutura semântica da aplicação.
 * **CSS3 (Custom Properties & Flexbox):** Estilização responsiva com tema inspirado na tradição francesa (*French Royal Blue* e *Gold*), animações suaves (`@keyframes fadeIn`) e adaptação para dispositivos móveis.
 * **JavaScript (ES6+):** Lógica de embaralhamento (*Fisher-Yates*), manipulação dinâmica do DOM, controle de estado e cálculo de pontuação.
-* **Google Fonts:** Tipografias *Cinzel*, *Playfair Display* e *Raleway*[cite: 11].
+* **Google Fonts:** Tipografias *Cinzel*, *Playfair Display* e *Raleway*.
 
 ---
 
@@ -36,7 +36,7 @@ Por ser uma aplicação *single-file* (arquivo único) sem dependências de serv
 
 1. Baixe ou clone este repositório.
 2. Abra o arquivo `Pensadores Franceses Game.html` diretamente em qualquer navegador moderno (Chrome, Firefox, Edge, Safari).
-3. É necessária conexão com a internet apenas para carregar as fontes do Google Fonts[cite: 11].
+3. É necessária conexão com a internet apenas para carregar as fontes do Google Fonts.
 
 ---
 
@@ -46,7 +46,7 @@ Por ser uma aplicação *single-file* (arquivo único) sem dependências de serv
 2. Clique nas palavras em **Opções de Palavras** na ordem correta para formar a frase original em francês.
 3. Caso precise corrigir a ordem, clique sobre a palavra na área **Sua Resposta em Francês** para devolvê-la às opções, ou clique em **Limpar** para reiniciar a pergunta atual.
 4. Clique em **Verificar** para conferir sua resposta.
-5. Clique em **Próxima** para avançar até completar as 50 perguntas e descobrir seu título final[cite: 11].
+5. Clique em **Próxima** para avançar até completar as 50 perguntas e descobrir seu título final.
 
 ---
 
